@@ -1,4 +1,4 @@
-# contao-pdf-template
+# contao-mpdf-template-bundle
 
 **Mit der pdf-template Erweiterung können Sie die PDF-Ausgabe im Artikel (Syndikation) mit einer PDF-Vorlagedatei gestalten.**
 
