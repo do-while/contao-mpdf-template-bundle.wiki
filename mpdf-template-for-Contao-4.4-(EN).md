@@ -6,6 +6,13 @@
 With the extension mpdf-template, a saved PDF file can be used as a layout template for the PDF output. The template must be in **PDF Specification 1.4** format. The template can contain one or more pages that are copied to the output in order of sequence. If more pages are printed than there are in the PDF template, the last page is repeated until the end of the output.
 
 
+### Installation
+Simply install the extension with the **Contao Manager** or on the command line with the **Composer**:
+
+`composer require do-while/contao-mpdf-template-bundle`
+
+
+
 ### Settings
 The settings are made in the "Website root" and apply to all pages below this starting point. This makes it possible to use different PDF layouts depending on language or domain. Depending on the layout, you can set the margins of the text output so that the header or footer of the template is not overwritten by the articles.
 
