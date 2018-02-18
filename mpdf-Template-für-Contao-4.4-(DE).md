@@ -9,7 +9,7 @@ Mit der Erweiterung mpdf-template kann eine gespeicherte PDF-Datei als Layoutvor
 ### Installation
 Installieren Sie die Erweiterung einfach mit dem **Contao Manager** oder auf der Kommandozeile mit dem **Composer**:
 
-`composer require do-while/contao-pdfforms-bundle`
+`composer require do-while/contao-mpdf-template-bundle`
 
 
 
