@@ -5,6 +5,8 @@
 
 Mit der Erweiterung mpdf-template kann eine gespeicherte PDF-Datei als Layoutvorlage für die PDF-Ausgabe dienen. Die Vorlage muss im Format **PDF Specification 1.4** vorliegen. Die Vorlage kann eine oder mehrere Seiten enthalten, die der Reihenfolge nach in die Ausgabe übernommen werden. Werden mehr Seiten ausgegeben, als in der Vorlage vorhanden sind, wiederholt sich die letzte Seite bis zum Ende der Ausgabe. Ab Version 1.2 ist die Vorlagen-PDF optional.
 
+Ab Version 1.3 kann der **Dateiname des Downloads** als GET-Parameter `&t=foo` in der URL mit angegeben werden.
+
 
 ### Installation
 Installieren Sie die Erweiterung einfach mit dem **Contao Manager** oder auf der Kommandozeile mit dem **Composer**:
@@ -40,6 +42,6 @@ Für die Ausgabe bindet die Erweiterung eine eigene CSS in /files/mpdf.css ein, 
 
 
 ___
-Softleister - 2019-12-23
+Softleister - 2020-01-21
 
 Die Erweiterung basiert auf dem Modul mPDF, siehe (https://github.com/mpdf/mpdf)
