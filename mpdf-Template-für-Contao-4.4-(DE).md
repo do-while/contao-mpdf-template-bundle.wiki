@@ -5,7 +5,7 @@
 
 Mit der Erweiterung mpdf-template kann eine gespeicherte PDF-Datei als Layoutvorlage für die PDF-Ausgabe dienen. Die Vorlage muss im Format **PDF Specification 1.4** vorliegen. Die Vorlage kann eine oder mehrere Seiten enthalten, die der Reihenfolge nach in die Ausgabe übernommen werden. Werden mehr Seiten ausgegeben, als in der Vorlage vorhanden sind, wiederholt sich die letzte Seite bis zum Ende der Ausgabe. Ab Version 1.2 ist die Vorlagen-PDF optional.
 
-Ab Version 1.3 kann der **Dateiname des Downloads** als GET-Parameter `&t=foo` in der URL mit angegeben werden.
+Ab Version 1.3 kann der **Dateiname des Downloads** als GET-Parameter `&t=foo` in der URL mit angegeben werden. Dazu kann beispielsweise das Template `mod_article.html5` angepasst werden.
 
 
 ### Installation
